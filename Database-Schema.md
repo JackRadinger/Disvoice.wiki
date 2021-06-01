@@ -78,7 +78,7 @@
 ## `GET /api/user/:id/servers`
 * Return a user's joined servers
 
-# `GET /api/auth/`
+## `GET /api/auth/`
 * Returns a logged in user's information
 ## `POST /api/auth/signup`
 * Signs up a new user
