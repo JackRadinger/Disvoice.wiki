@@ -11,7 +11,7 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Database Schema](https://github.com/JackRadinger/Discord/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
-## [Front-End Routes](https://github.com/JackRadinger/Discord/wiki/Front-End-Routes)
+## [Front-End Routes](https://github.com/JackRadinger/Discord/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
 ## Technologies
