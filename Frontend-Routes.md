@@ -2,4 +2,4 @@
 
 ## Splash/Home Page
 
-### `GET /`
+ `GET /`
