@@ -20,7 +20,7 @@
 
 ![image of Home Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Home_Page.png)
 
-![image of Server Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Discord.png)
+![image of Server Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Server_Page.png)
 
 ![image of Direct Message Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Direct_Messages.png)
 
