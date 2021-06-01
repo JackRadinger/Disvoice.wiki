@@ -1,6 +1,4 @@
-
-
-
+![image of schema](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/DiscordDBSchema.pdf)
 
 
 ## `Users`
