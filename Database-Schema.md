@@ -69,9 +69,9 @@
 * a message belongs to a user
 * a message belongs to a channel
 
-## Backend Routes
+# Backend Routes
 
-- GET /api/user/:id
+## GET /api/user/:id
 * Returns a user's information
 - PUT /api/user/:id
 * Update's a user's profile picture
