@@ -18,5 +18,10 @@
 
 # Wire Frame
 
+![image of Home Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Discord.png)
+
+![image of Server Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Discord.png)
+
+![image of Direct Message Page](https://github.com/JackRadinger/Discord/blob/main/Wiki_Images/Discord.png)
 
 
