@@ -8,7 +8,7 @@ List of features needed for the minimum viable product, MVP.
 ## [User Stories](https://github.com/JackRadinger/Discord/wiki/User-Stories)
 List of actions a user should be able to take.
 
-## [API Documentation](https://github.com/JackRadinger/Discord/wiki/wiki/API-Documentation)
+## [API Documentation](https://github.com/JackRadinger/Discord/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
 ## [Database Schema](https://github.com/JackRadinger/Discord/wiki/Database-Schema)
