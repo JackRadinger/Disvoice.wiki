@@ -41,3 +41,11 @@
 * Edits a server
 ## `DELETE /api/server/`
 * Deletes a server
+
+
+## `POST /api/channel/`
+* Creates a channel
+## `PUT /api/channel/:id`
+* Edits a channel
+## `DELETE /api/channel/:id`
+* Deletes a channel
